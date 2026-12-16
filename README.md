@@ -1,4 +1,20 @@
-# Comandos del Taller Docker 2026
+# Docker Workshop for Embedded Systems — Materials
+
+Materials for a hands-on **Docker** mini-workshop for the Embedded Systems course: students install Docker Engine, build and run containers, and containerize a small computer-vision application.
+
+- Commands guide (below, in Spanish): step-by-step commands for each challenge, meant to be copied directly during the session.
+- [`Guia_estudiantes.md`](Guia_estudiantes.md): student guide.
+- [`Dockerfile`](Dockerfile) + [`clothing_color.py`](clothing_color.py): sample OpenCV/YOLO app used as the containerization exercise.
+
+**Tech:** Docker · Linux · Python · OpenCV
+
+*Instituto Tecnológico de Costa Rica, 2026.*
+
+---
+
+## Documentación original (español)
+
+### Comandos del Taller Docker 2026
 > Copiá desde aquí, no desde el PDF.
 
 ---
